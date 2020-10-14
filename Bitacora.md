@@ -1,1 +1,9 @@
-##  Bitacora asociada al proyecto Combi-Iot
+### Bitácora del proyecto Combi-Iot :memo:
+A continuación se muestran, en formato de tabla, los avances del proyecto junto a su fecha de realización.
+
+| Día | Descripción de avance | Más información |
+| -- | -- | -- |
+| 30/09 | Repositorio actualizado con el Plan de proyecto evaluado por la cátedra. | - |
+| 10/10 | Definición del lenguaje y framework para la implementación del servidor web: Python +  | - |
+| 12/10 | Búsqueda de librería para generar código pdf417 + prueba de codificación genérica. | - |
+| 14/10 | Comienzo con la estructura del proyecto. | - |

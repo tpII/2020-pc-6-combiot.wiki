@@ -50,7 +50,14 @@ image = render_image(codes)  # Pillow Image object
 image.save('./media/barcode.jpg')
 
 ```
-Esto código genera una imagen con el nombre "barcode" en la carpeta "media" del proyecto.
+Esto código genera una imagen con el nombre "barcode" en la carpeta "media" del proyecto. 
+
+La imagen generada puede verse en el siguiente link: [Código de barras](https://drive.google.com/file/d/1bgvVeHaTFZsOjLiNioPEiMN9fzv9lexb/view?usp=sharing)
+
 Luego esta imagen la decodificamos con un decodificador online (https://zxing.org/w/decode.jspx) y obtuvimos la data original.
+
+Imagen del decodificador: [Interfaz del decodificador](https://drive.google.com/file/d/1k5Mouf6Wlc2T96M8o-_5xNVxSxUB6yxZ/view?usp=sharing)
+
+Respuesta al decodificar nuestra imagen: [Resultado](https://drive.google.com/file/d/1C5SMGxWtAQl5hbdYm5hQA6DajgjpZTYM/view?usp=sharing)
 
 

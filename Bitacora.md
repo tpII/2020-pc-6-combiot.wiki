@@ -8,4 +8,4 @@ A continuación se muestran, en formato de tabla, los avances del proyecto junto
 | 15/10 | Definición del lenguaje y framework para la implementación del servidor web: Python + Django | - |
 | 16/10 | Búsqueda de información sobre django y su implementación | - |
 | 19/10 | Implementación de una estructura inicial para el proyecto + prueba local | - |
-| 21/10 | Modelado inicial de la base de datos + discución sobre diseño y lujo de trabajo de la pagina web | - |
+| 21/10 | Modelado inicial de la base de datos + discusión sobre diseño y flujo de trabajo de la pagina web | [Diseño y base de datos](https://docs.google.com/document/d/1DzIvGNyO7sBHg5dZq6ZR3de2iraBTaEkEmhfrs4auzg/edit?usp=sharing) |

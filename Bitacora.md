@@ -10,3 +10,6 @@ A continuación se muestran, en formato de tabla, los avances del proyecto junto
 | 19/10 | Implementación de una estructura inicial para el proyecto + prueba local | - |
 | 21/10 | Modelado inicial de la base de datos + discusión sobre diseño y flujo de trabajo de la pagina web | [Diseño y base de datos](https://docs.google.com/document/d/1DzIvGNyO7sBHg5dZq6ZR3de2iraBTaEkEmhfrs4auzg/edit?usp=sharing) |
 | 22/10 | Reunión de avance con el docente en la que se decidió: considerar capacidad ilimitada en la combi (siempre hay turnos disponibles) + limitar la interfaz de la pagina web a registrar usuario y reservar turno (generar un codigo pdf417) | - |
+| 01/11 | Investigación de librerias para decodificación | - |
+| 06/11 | Reunión de avance con el docente. Pruebas de librerias encontradas para decodificacion + docker | - |
+| 09/11 | Prueba de decodificacion de codigo pdf417 | - |

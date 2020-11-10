@@ -6,9 +6,9 @@ Inicialmente investigamos las librerias, encontramos algunas como:
 - entre otras
 
 Sin embargo, la mayoria, nos trajeron mas inconvenientes que soluciones. 
-Por otro lado, luego de la reunion con el docente, encontramos dos alternativas:
+Por otro lado, luego de la reunion con el docente, encontramos dos alternativas: decodificador online o usando docker.
 
-1) Decodificador online:
+### Decodificador online:
 Haciendo uso de la libreria requests realizamos un post a un decodificador online, junto con la imagen y obtuvimos como resultado:
 ```
 import requests
@@ -31,4 +31,3 @@ Al imprimir la respuesta obtenemos:
     </style></head><body><div id="main"><div id="header"><h1><img alt="" id="icon" src="zxing-icon.png"/> Decode Succeeded</h1></div><table id="result"><tr><td>Raw text</td><td><pre>{'name': 'Cliente', 'date': '12/10/2020', 'valid': True}</pre></td></tr><tr><td>Raw bytes</td><td><pre>(Not applicable)</pre></td></tr><tr><td>Barcode format</td><td>PDF_417</td></tr><tr><td>Parsed Result Type</td><td>TEXT</td></tr><tr><td>Parsed Result</td><td><pre>{'name': 'Cliente', 'date': '12/10/2020', 'valid': True}</pre></td></tr></table></div></body></html>
 ```
 Donde se puede ver en el "Parsed Result" la informacion decodificada.
-

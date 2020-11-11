@@ -18,5 +18,32 @@ docker build -t combi .
 ```
 4) Corremos la imagen de forma local:
 ```
+docker container run -itd --name combi  -v $PWD:/combi combi:latest
+```
+5) Para correr comandos dentro del contenedor utilizamos el siguiente comando:
+```
+docker exec -it combi ash
+```
+6) Entramos a la carpeta combi y corremos el programa en python "deco-docker.py" para decodificar la imagen del pdf417. 
 
+Contenido del deco-docker.p
+```
+from pyzxing import BarCodeReader
+
+reader = BarCodeReader()
+results = reader.decode('./barcode.png')
+print(results)
+```
+Obteniendo el siguiente resultado:
+```
+[{'filename': 'file:///combi/./barcode.png', 'format': 'PDF_417', 'type': 'TEXT', 'raw': "{'name': 'Cliente', 'date': '12/10/2020', 'valid': True}", 'parsed': "{'name': 'Cliente', 'date': '12/10/2020', 'valid': True}", 'points': [(20.0, 20.0), (20.0, 487.0), (533.0, 20.0), (533.0, 487.0), (71.0, 20.0), (71.0, 487.0), (479.0, 20.0), (479.0, 487.0)]}]
+```
+
+7) Para quedarnos con la informacion del campo 'parsed' que es la que nos interesa simplemente accedemos de la siguiente manera:
+```
+results[0]['parsed']
+```
+Obteniendo asi:
+```
+{'name': 'Cliente', 'date': '12/10/2020', 'valid': True}
 ```

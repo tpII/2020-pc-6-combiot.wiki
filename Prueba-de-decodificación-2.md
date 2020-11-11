@@ -12,5 +12,6 @@ RUN apk add openjdk8 wget gcc g++ \
     && pip install pyzxing
 ENV PATH=/etc/maven/bin:$PATH
 ```
-3) Creamos la imagen con el comando:
+3) Creamos la imagen con el comando: docker build -t combi .
+
 4) Corremos la imagen de forma local:

@@ -17,4 +17,5 @@ A continuación se muestran, en formato de tabla, los avances del proyecto junto
 | 15/11 | Integración de la codificación a la pagina web. | |
 | 20/11 | Integracion de la decodificación a la pagina web. | |
 | 22/11 | Comienzo de la demo. | |
-| 30/11 | Notamos que la imagen docker no es necesaria para que funcione la libreria pyzxing. | |
+| 30/11 | Notamos que la imagen docker no es necesaria para que funcione la libreria pyzxing al utilizar Django. | |
+| 02/11 | Comenzamos la documentación final del proyecto. | |

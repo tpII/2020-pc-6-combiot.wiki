@@ -14,4 +14,7 @@ A continuación se muestran, en formato de tabla, los avances del proyecto junto
 | 06/11 | Reunión de avance con el docente. Tema: librerias encontradas para decodificacion + docker | - |
 | 09/11 | Prueba de decodificacion de codigo pdf417 | [Prueba de decodificacion 1 - Online](https://github.com/tpII/2020-pc-6-combiot/wiki/Pruebas-de-decodificaci%C3%B3n)|
 | 10/11 | Prueba de decodificacion de codigo pdf417 | [Prueba de decodicacion 2 - Docker](https://meet.google.com/linkredirect?authuser=0&dest=https%3A%2F%2Fgithub.com%2FtpII%2F2020-pc-6-combiot%2Fwiki%2FPrueba-de-decodificaci%25C3%25B3n-2)|
-| 15/11 | Integración de la decodificación a la pagina web. | |
+| 15/11 | Integración de la codificación a la pagina web. | |
+| 20/11 | Integracion de la decodificación a la pagina web. | |
+| 22/11 | Comienzo de la demo. | |
+| 30/11 | Notamos que la imagen docker no es necesaria para que funcione la libreria pyzxing. | |
